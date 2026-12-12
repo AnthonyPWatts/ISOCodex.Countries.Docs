@@ -6,7 +6,7 @@ This project is not an official ISO product and does not claim ISO endorsement.
 
 ## Country And Territory Seed Data
 
-The current country and territory seed is derived from Unicode CLDR 48.2. It includes 249 current ISO-style entries with:
+The current country and territory seed is derived from Unicode CLDR 49. It includes 249 current ISO-style entries with:
 
 - alpha-2 code;
 - alpha-3 code;
@@ -26,7 +26,7 @@ The package includes [third-party notices](../THIRD-PARTY-NOTICES.md) for Unicod
 
 ## Country Display Names, Aliases, And Code Elements
 
-Country display names are generated from selected Unicode CLDR 48.2 locale files:
+Country display names are generated from selected Unicode CLDR 49 locale files:
 
 - `common/main/en.xml`
 - `common/main/de.xml`
@@ -40,7 +40,7 @@ Country display names are generated from selected Unicode CLDR 48.2 locale files
 - `common/main/fr.xml`
 - `common/main/es.xml`
 
-`common/main/pt_BR.xml` is part of the pinned fallback policy check, but CLDR 48.2 supplies no direct territory display names in that file; `pt-BR` lookups therefore fall back visibly to `pt`.
+`common/main/pt_BR.xml` is part of the pinned fallback policy check, but CLDR 49 supplies no direct territory display names in that file; `pt-BR` lookups therefore fall back visibly to `pt`.
 
 Generated display names are Unicode strings normalised to NFC. The package preserves source script exactly, including non-Latin and right-to-left text. It does not transliterate, strip accents, reverse right-to-left strings, or add manual directionality marks.
 
@@ -59,7 +59,7 @@ Special code elements are generated into `CountryCodeElementRegistry` for `EU`, 
 
 ## Subdivision Seed Data
 
-The subdivision seed is derived from Unicode CLDR 48.2. It includes 5,027 regular subdivision entries across 200 countries.
+The subdivision seed is derived from Unicode CLDR 49. It includes 5,027 regular subdivision entries across 200 countries.
 
 The generation source files are:
 
@@ -71,8 +71,8 @@ The generated registry includes CLDR regular subdivision identifiers and English
 
 ## Data Version
 
-- Identifier: `cldr-48.2-country-name-alias-subdivision-seed-2026-06`
-- Date checked: 2026-06-19
+- Identifier: `cldr-49-country-name-alias-subdivision-seed-2026-12`
+- Date checked: 2026-12-12
 - Runtime exposure: `CountryDataVersion`
 
 The data version identifies the checked-in package data posture. It is not an ISO publication identifier.

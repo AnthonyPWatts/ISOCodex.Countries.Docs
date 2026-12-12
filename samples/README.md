@@ -1,6 +1,6 @@
 # Runnable examples
 
-Install the stable .NET 10 SDK (10.0.401 or later in 10.0). Clone this public repository, then choose an example:
+Install the stable .NET 10 SDK (10.0.405 or later in 10.0). Clone this public repository, then choose an example:
 
 | Example | Demonstrates |
 | --- | --- |
