@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.2 (unreleased)
+## 1.1.2 - 2026-12-12
 
 - Refreshed CLDR 49 English names for HM, SH and TF and corrected ID-PE to Papua Pegunungan. Codes and aliases are unchanged.
 - Updated System.Text.Json to 10.0.16 for .NET Standard 2.0. The net8.0 asset continues to use framework JSON.
