@@ -106,7 +106,7 @@ Typical mixed lookup outcomes:
 
 Country codes are identifiers. Display names are human-readable metadata.
 
-The package includes a generated `CountryNameRegistry` backed by selected Unicode CLDR 48.2 locale files. Names are stored as Unicode, normalised to NFC, and preserved in their source script. No transliteration is performed, and right-to-left text is preserved rather than reversed.
+The package includes a generated `CountryNameRegistry` backed by selected Unicode CLDR 49 locale files. Names are stored as Unicode, normalised to NFC, and preserved in their source script. No transliteration is performed, and right-to-left text is preserved rather than reversed.
 
 ```csharp
 CountryAlpha2Code de = CountryAlpha2Code.Parse("DE");
@@ -257,13 +257,13 @@ var options = CountryRegistry.All
 
 ## Data Sources And Limitations
 
-The country seed data is derived from Unicode CLDR 48.2 and includes 249 current ISO-style country and territory entries with alpha-2, alpha-3, numeric, and English display-name metadata. Country display names are CLDR-derived labels, not official government names or geopolitical authority.
+The country seed data is derived from Unicode CLDR 49 and includes 249 current ISO-style country and territory entries with alpha-2, alpha-3, numeric, and English display-name metadata. Country display names are CLDR-derived labels, not official government names or geopolitical authority.
 
 The display-name registry currently includes 2,739 generated country display names across selected CLDR locales. Localised names may use non-Latin scripts and right-to-left writing systems.
 
 Special code elements such as `EU`, `QO`, `XA`, `XB`, `XK`, and `ZZ` are generated from CLDR display metadata but are not equivalent to current countries. Deprecated territory aliases such as `UK` are available only through `CountryAliasRegistry`.
 
-Subdivision seed data is derived from Unicode CLDR 48.2 and includes 5,027 regular subdivision entries across 200 countries. It provides code and English display-name lookup. Subdivision type metadata is `Unknown` unless a specific reviewed overlay exists.
+Subdivision seed data is derived from Unicode CLDR 49 and includes 5,027 regular subdivision entries across 200 countries. It provides code and English display-name lookup. Subdivision type metadata is `Unknown` unless a specific reviewed overlay exists.
 
 This package is not a redistributed official ISO dataset.
 

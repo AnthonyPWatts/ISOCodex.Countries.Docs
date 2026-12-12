@@ -2,7 +2,7 @@
 
 ## Unicode CLDR
 
-Country, territory, and subdivision seed data is derived from Unicode CLDR release 48.2:
+Country, territory, and subdivision seed data is derived from Unicode CLDR release 49:
 
 - `common/supplemental/supplementalData.xml`
 - `common/supplemental/supplementalMetadata.xml`

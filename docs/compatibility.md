@@ -1,23 +1,25 @@
 # Package compatibility
 
-The current coordinated versions are Countries **1.1.1**, Addressing **2.1.1** and Currency **1.1.1**. These documentation and metadata patches preserve the targets and public APIs introduced by the 1.1.0 / 2.1.0 compatibility release.
+The December 2026 release includes [Countries 1.1.2](https://www.nuget.org/packages/ISOCodex.Countries/1.1.2), [Addressing 2.2.0](https://www.nuget.org/packages/ISOCodex.Addressing/2.2.0) and [Currency 1.1.2](https://www.nuget.org/packages/ISOCodex.Currency/1.1.2). Update each family you use. Cross-package dependencies retain their earlier minimum versions.
 
 | Packages | Supported applications |
 | --- | --- |
 | Countries | .NET Framework 4.7.2+ and modern .NET; includes Standard 2.0 and .NET 8 assets |
-| Addressing core and all 11 country packs | .NET Framework 4.7.2+ and modern .NET through Standard 2.0 |
+| Addressing core and 12 country packs | .NET Framework 4.7.2+ and modern .NET through Standard 2.0 |
 | Currency core, Addressing/Countries bridges, Dapper, exchange abstractions, both JSON adapters and validation | .NET Framework 4.7.2+ and modern .NET through Standard 2.0 |
-| Currency.AspNetCore | .NET 9+; does not support classic ASP.NET |
+| Currency.AspNetCore | Use .NET 10 with the `net9.0` asset. Classic ASP.NET is unsupported. |
 | Currency.EntityFrameworkCore | .NET 10 / EF Core 10; does not support EF6 |
 | Currency.Analyzers | Roslyn 5.3+ compiler host, independently of the application target |
+
+Microsoft support for .NET 9 ended on [10 November 2026](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core). The .NET 9 tests check backwards compatibility.
 
 Framework executables should enable `AutoGenerateBindingRedirects` and `GenerateBindingRedirectsOutputType`.
 
 ## Verification and limits
 
-The compatibility release passed 654 unit tests, package/API validation for the 23 runtime packages, inspection of all 24 packages, and nine package-consuming applications targeting net472, net48 and net10.0. The Framework applications ran on installed Framework 4.8.1.
+The Windows check ran 764 solution tests and 27 HTTP tests against the packaged adapter. It inspected all 25 packages and ran nine consumer applications targeting `net472`, `net48` and `net10.0`. The Framework tests used the installed .NET Framework 4.8.1 runtime for both targets.
 
-A separate console demo restored six published ISOCodex packages directly from NuGet.org and passed 16 checks per target for net462 and net472: country lookup/JSON, address profiles/validation/formatting for Spain, France and Ireland, and money arithmetic/precision. NuGet correctly rejected its plain net46 target.
+A separate console demo for the September release restored six published ISOCodex packages directly from NuGet.org and passed 16 checks per target for net462 and net472: country lookup/JSON, address profiles/validation/formatting for Spain, France and Ireland, and money arithmetic/precision. NuGet correctly rejected its plain net46 target.
 
 The net462 experiment does not lower the supported 4.7.2 floor, prove execution on an original 4.6.2 runtime, or establish compatibility for every optional adapter. Framework 3.5 is not supported.
 

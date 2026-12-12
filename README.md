@@ -16,14 +16,14 @@ cd ISOCodex.Countries.Docs
 dotnet run --project samples/CountryLookup.Console
 ```
 
-[Browse all runnable examples](samples/README.md). They use published NuGet packages and need no private repository access.
+[Browse all runnable examples](https://github.com/AnthonyPWatts/ISOCodex.Countries.Docs/blob/main/samples/README.md). They use published NuGet packages and need no private repository access.
 
 ## Install
 
-Current release: **1.1.1**. [View on NuGet](https://www.nuget.org/packages/ISOCodex.Countries/1.1.1).
+[View the latest stable release on NuGet](https://www.nuget.org/packages/ISOCodex.Countries).
 
 ```powershell
-dotnet add package ISOCodex.Countries --version 1.1.1
+dotnet add package ISOCodex.Countries
 ```
 
 ## What it provides
